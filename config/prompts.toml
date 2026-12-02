@@ -1,0 +1,29 @@
+version = 1
+
+# Agent 主提示词。路径相对于本配置文件所在目录。
+[agent]
+common = "../src/prompts/assets/agent/agent_zh.md"
+permissions = "../src/prompts/assets/agent/permissions_zh.md"
+default_model = "../src/prompts/assets/models/default.md"
+
+# 独立工作流提示词。
+[workflows]
+compaction = "../src/prompts/assets/workflows/compact_zh.md"
+approval_review = "../src/prompts/assets/workflows/approval_review_zh.md"
+
+# 长期记忆子系统提示词。
+[memory]
+extract = "../src/prompts/assets/memory/extract.md"
+consolidate = "../src/prompts/assets/memory/consolidate.md"
+query_rewrite = "../src/prompts/assets/memory/query_rewrite.md"
+
+# 模型名称采用“精确匹配或名称加连字符前缀匹配”。
+# 多项匹配时使用名称最长的一项；没有匹配时使用 agent.default_model。
+# 被选中的文件不存在或为空时会明确报错，不会静默回退。
+[model_profiles]
+"deepseek" = "../src/prompts/assets/models/deepseek.md"
+"gpt-5.1-codex-max" = "../src/prompts/assets/models/openai/gpt_5_1_codex_max.md"
+"gpt-5.2-codex" = "../src/prompts/assets/models/openai/gpt_5_2_codex.md"
+"gpt-5.2" = "../src/prompts/assets/models/openai/gpt_5_2.md"
+"gpt-5.1-codex" = "../src/prompts/assets/models/openai/gpt_5_1_codex.md"
+"gpt-5-codex" = "../src/prompts/assets/models/openai/gpt_5_codex.md"

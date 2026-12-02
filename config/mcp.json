@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "stdio-example": {
+      "enabled": false,
+      "command": "python",
+      "args": ["mcps/stdio_example.py"],
+      "cwd": "."
+    },
+    "http-example": {
+      "enabled": false,
+      "url": "http://127.0.0.1:8080/mcp"
+    }
+  }
+}

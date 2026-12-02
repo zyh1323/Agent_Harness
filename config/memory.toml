@@ -1,0 +1,21 @@
+# PyHarness 长期记忆配置。
+# 加载优先级：--memory-config > 项目根目录 config/memory.toml
+# > 当前 workspace/config/memory.toml。
+# 总开关不写在本文件中，只能通过 --memories on|off 控制。
+
+[memories]
+generate_memories = true
+use_memories = true
+disable_on_external_context = false
+min_rate_limit_remaining_percent = 25
+max_raw_memories_for_consolidation = 256
+max_rollout_age_days = 30
+max_rollouts_per_startup = 16
+max_unused_days = 30
+min_rollout_idle_hours = 6
+max_injected_memories = 40
+
+# 下面三个模型覆盖项省略时，使用当前会话模型。
+# extract_model = "deepseek-flash"
+# consolidation_model = "deepseek-flash"
+# query_model = "deepseek-flash"
